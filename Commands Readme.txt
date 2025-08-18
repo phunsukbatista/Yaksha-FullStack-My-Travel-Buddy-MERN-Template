@@ -9,8 +9,6 @@ BackEnd-Commands
 
 * npm run test -> to run all test cases. It is mandatory to run this command before submission of workspace -> takes 5 to 6 min
 
-* You need to use CTRL+Shift+B - command compulsorily on code IDE, before final submission as well. This will push or save the updated contents in the internal git/repository, and will be used to evaluate the code quality.
-
 
 FrontEnd-Commands
 * You can follow series of command to setup ReactJs environment once you are in your project-name folder:
@@ -23,4 +21,4 @@ FrontEnd-Commands
 
 * npm run test -> to run all test cases. It is mandatory to run this command before submission of workspace -> takes 5 to 6 min
 
-* You need to use CTRL+Shift+B - command compulsorily on code IDE, before final submission as well. This will push or save the updated contents in the internal git/repository, and will be used to evaluate the code quality.
+
